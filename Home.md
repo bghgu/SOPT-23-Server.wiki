@@ -1,0 +1,1 @@
+Welcome to the SOPT-23-seminar7 api Server wiki!
